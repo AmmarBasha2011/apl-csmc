@@ -1,0 +1,20 @@
+{
+  "name": "csmc",
+  "package": "csmc",
+  "version": "1.0.0",
+  "title": "مكتبة csmc للغة APL",
+  "description": "مكتبة csmc للغة APL. كلمات عربية للغة APL تلف حزمة csmc.",
+  "entry": "csmc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "csmc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "csmc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-csmc"
+}
