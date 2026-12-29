@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة csmc للغة APL
 
 مكتبة csmc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `csmc`.
